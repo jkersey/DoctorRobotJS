@@ -620,8 +620,8 @@ function HelpScreen() {
 
     this.draw = function() {
         ctx.drawImage(splash_screen_img, 0, 0);
-        game_lib.draw_text("Z:          FIRE",80, 220);
-        game_lib.draw_text("X:          JUMP/JETPACK",80, 234);
+        game_lib.draw_text("Z:          JUMP/JETPACK",80, 220);
+        game_lib.draw_text("X:          FIRE",80, 234);
         game_lib.draw_text("DOWN ARROW: CROUCH", 80, 248);
         game_lib.draw_text("DO NOT GET SHOT", 80, 262);
     };
